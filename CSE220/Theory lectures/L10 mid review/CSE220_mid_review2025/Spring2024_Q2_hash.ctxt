@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Spring2024_Q2_hash
+comment1.params=elem\ next
+comment1.target=Node(char,\ Node)
+comment2.params=list\ st
+comment2.target=int\ hash(Node,\ java.lang.String)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4

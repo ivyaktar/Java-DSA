@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=AdjacentSwapStack
+comment1.params=data
+comment1.target=ANode(int)
+comment2.params=st
+comment2.target=MidStack\ doAdjacentSwap(MidStack)
+comment3.params=st
+comment3.target=void\ printStack(MidStack)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

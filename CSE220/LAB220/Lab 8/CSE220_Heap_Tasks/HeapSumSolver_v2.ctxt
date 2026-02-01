@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=HeapSumSolver_v2
+comment1.params=A\ k
+comment1.target=int\ heapSum(int[],\ int)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+comment2.text=Main\ method\ to\ run\ the\ heapSum\ logic\ on\ a\ sample\ array.
+numComments=3

@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=RecursionExamples03LinkedList
+comment1.params=elem\ next
+comment1.target=Node(int,\ Node)
+comment10.params=head
+comment10.target=java.lang.Integer\ find_minimum(Node)
+comment11.params=temp
+comment11.target=int\ find_min_recursive(Node)
+comment12.params=args
+comment12.target=void\ main(java.lang.String[])
+comment2.params=elem
+comment2.target=Node(int)
+comment3.params=head
+comment3.target=void\ printLL(Node)
+comment4.params=arr
+comment4.target=Node\ arr2LL(int[])
+comment5.params=arr\ index
+comment5.target=Node\ arr2LL_recursive(int[],\ int)
+comment6.params=temp
+comment6.target=void\ printForward(Node)
+comment7.params=temp
+comment7.target=void\ printBackward(Node)
+comment8.params=head
+comment8.target=java.lang.Integer\ find_max(Node)
+comment9.params=temp
+comment9.target=int\ find_max_recursive(Node)
+numComments=13

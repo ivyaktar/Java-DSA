@@ -1,0 +1,48 @@
+You're right to question this! Let me explain the initialization and why we explicitly insert `0` values even though the `MinHeap` starts empty.
+
+### Understanding the Initialization
+
+1. **Heap Initial State**:  
+   - When we create a `new MinHeap(m)`, the internal `heap` array is allocated, but all values are `0` by default (since Java initializes primitive `int` arrays with zeros).  
+   - However, the `size` variable is `0`, meaning the heap is logically empty despite the underlying array having zeros.
+
+2. **Why Explicitly Insert `0`?**  
+   - The `insert(0)` operation does two things:  
+     - It increments the `size` of the heap (from `0` to `m`).  
+     - It ensures the heap's internal structure (parent/child relationships) is properly maintained via `swim()`.  
+   - Without this, `extractMin()` would fail because the heap would still be considered empty (`size = 0`).
+
+### Key Problem Without Initialization
+If you skip the initialization loop:
+```java
+for (int i = 0; i < m; i++) {
+    minHeap.insert(0);  // ← This loop is crucial!
+}
+```
+and try to call `extractMin()` immediately:
+- The heap is empty (`size = 0`), so `extractMin()` throws an exception (e.g., `IllegalStateException`).  
+- The heap's internal array might contain zeros, but they are *not part of the logical heap* until inserted.
+
+### Alternative Approach
+If you want to avoid inserting zeros, you could modify the `MinHeap` constructor to pre-fill the heap:
+```java
+public MinHeap(int capacity) {
+    this.capacity = capacity;
+    this.size = capacity;  // ← Set size to capacity
+    this.heap = new int[capacity + 1];  // Default zeros
+    // No need to call swim() since all values are equal (0)
+}
+```
+But this is less flexible (e.g., if you later want to initialize workers with different loads).
+
+### Summary
+- **Explicit `insert(0)` ensures the heap is logically populated** (not just zero-initialized in memory).  
+- It maintains the heap invariant (parent ≤ children) via `swim()`.  
+- Without it, the heap would appear empty, causing errors when calling `extractMin()`.
+
+### Output Example
+For `tasks = {2, 4, 7, 1, 6}` and `m = 4`, the final loads are `[7, 7, 6, 2]` because:
+1. Tasks are assigned to the least-loaded worker at each step.  
+2. The zeros ensure all workers start equally.  
+
+If you remove the initialization loop, the code would crash when trying to assign the first task. The zeros are logically necessary, even if the array initially contains zeros.

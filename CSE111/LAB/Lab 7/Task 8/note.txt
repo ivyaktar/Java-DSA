@@ -1,0 +1,48 @@
+Yes, exactly! Here's the key distinction between inheriting **methods** versus **private fields** in Java:
+
+### 1. **Private Fields (Variables)**
+- **Cannot be directly accessed** by child classes
+- The `private` modifier means the field is only visible within its own class
+- Example: Your `SportsPerson`'s `private String team` is invisible to `Player` and `Manager`
+
+### 2. **Public/Protected Methods (Including Getters)**
+- **Are inherited** by child classes
+- Child classes can call these methods to indirectly access private fields
+- Example: `public String getNameTeam()` is inherited and usable by `Player`/`Manager`
+
+### Visual Explanation:
+```java
+class SportsPerson {
+    private String team;  // 👈 Not inherited (invisible to children)
+    
+    public String getNameTeam() {  // 👈 IS inherited
+        return "Name: " + name + ", Team: " + team; 
+    }
+}
+
+class Player extends SportsPerson {
+    void print() {
+        // System.out.println(team);  // ❌ Compile error - private field
+        System.out.println(getNameTeam());  // ✅ Works - public method
+    }
+}
+```
+
+### Why This Design?
+1. **Encapsulation**: Private fields hide implementation details
+2. **Controlled Access**: Parent class can:
+   - Change internal storage (e.g., `team` → `teamName`) without breaking child classes
+   - Add validation/logic in getter methods
+3. **Security**: Prevents accidental/malicious modifications
+
+### Workarounds If You Need Direct Access:
+1. **Protected Visibility** (if you control the parent class):
+   ```java
+   protected String team;  // 👈 Now visible to children
+   ```
+2. **Getter Methods** (better practice):
+   ```java
+   public String getTeam() { return this.team; }  // Parent class adds this
+   ```
+
+In your original solution, using the existing `getNameTeam()` was the correct approach since it respects encapsulation while still providing the needed information.

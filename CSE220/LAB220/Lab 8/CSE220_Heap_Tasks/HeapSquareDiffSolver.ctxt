@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=HeapSquareDiffSolver
+comment1.params=A\ k
+comment1.target=int\ heapSquareDiff(int[],\ int)
+comment1.text=\ \r\n\ Performs\ k\ operations\:\r\n\ 1.\ Remove\ the\ largest\ and\ smallest\ element\ using\ MaxHeap\ and\ MinHeap.\r\n\ 2.\ Insert\ the\ difference\ of\ their\ squares.\r\n\ 3.\ Return\ the\ final\ sum\ of\ the\ array.\r\n
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

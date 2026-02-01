@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=LinkedListOperations
+comment1.params=elem\ next
+comment1.target=Node(int,\ Node)
+comment2.params=arr
+comment2.target=Node\ createList(int[])
+comment3.params=head
+comment3.target=void\ printLinkedList(Node)
+comment4.params=head\ idx
+comment4.target=Node\ nodeAt(Node,\ int)
+comment5.params=head
+comment5.target=Node\ reverse(Node)
+comment6.params=head\ i
+comment6.target=Node\ reverseAndSwap(Node,\ int)
+comment7.params=head\ i
+comment7.target=Node\ reverseAndSwap2(Node,\ int)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9

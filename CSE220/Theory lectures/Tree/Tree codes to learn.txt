@@ -1,0 +1,14 @@
+1. Array ---> BT
+2. BT ---> Array
+3. Level, depth, height calc
+4. Detection --4 types
+5. Symmetry
+6. Mirror
+7. No of codes
+8. Traversal
+9. BST Creation/Insertion
+10. BST balancing
+11. Deletion
+12. Searching
+13. Inorder successor and predecessor
+14. Level-wise Traversal

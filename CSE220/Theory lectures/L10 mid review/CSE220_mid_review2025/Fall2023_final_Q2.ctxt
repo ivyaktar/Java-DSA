@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Fall2023_final_Q2
+comment1.params=elem
+comment1.target=Node(int)
+comment2.params=elements
+comment2.target=Node\ createLinkedList(int[])
+comment3.params=head
+comment3.target=void\ printList(Node)
+comment4.params=head\ index
+comment4.target=Node\ nodeAt(Node,\ int)
+comment5.params=head\ dist
+comment5.target=int\ sumDist2(Node,\ int[])
+comment6.params=args
+comment6.target=void\ main(java.lang.String[])
+numComments=7

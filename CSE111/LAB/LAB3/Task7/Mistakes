@@ -1,0 +1,18 @@
+The code you provided has a few issues that need to be addressed. Below are the problems and their solutions:
+
+1. Array Initialization Issue:
+
+In the addItem method, you are re-initializing the items and price arrays every time an item is added. This will reset the arrays and lose previously added items.
+Solution: Initialize the items and price arrays once in the constructor or when the cart is created.
+2. Discount Calculation Issue:
+
+The giveDiscount method is incorrectly calculating the discount. It should subtract the discount from the total, not multiply the total by the discount percentage.
+Solution: Correct the discount calculation.
+3. Printing Discount Percentage:
+
+The discount percentage is being printed as a decimal, but it should be printed as a percentage.
+Solution: Adjust the formatting to print the discount as a percentage.
+4. Total Price Calculation:
+
+The total price is being calculated correctly, but the discount is not being applied correctly.
+Solution: Ensure the discount is applied correctly to the total price.

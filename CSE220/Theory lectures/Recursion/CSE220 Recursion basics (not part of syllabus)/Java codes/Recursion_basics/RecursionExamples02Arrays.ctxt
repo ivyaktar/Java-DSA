@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=RecursionExamples02Arrays
+comment1.params=i\ arr
+comment1.target=void\ arrForwardPrinting(int,\ int[])
+comment10.params=n
+comment10.target=int\ evenOdd(int)
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=i\ arr
+comment2.target=void\ arrBackwardPrinting(int,\ int[])
+comment3.params=arr
+comment3.target=int\ arrSumIterative(int[])
+comment4.params=i\ arr
+comment4.target=int\ arrSum(int,\ int[])
+comment5.params=i\ arr
+comment5.target=int\ arrSumWithPrint(int,\ int[])
+comment6.params=arr
+comment6.target=int\ arrMulIterative(int[])
+comment7.params=i\ arr
+comment7.target=int\ arrMul(int,\ int[])
+comment8.params=i\ arr
+comment8.target=int\ arrMulWithPrint(int,\ int[])
+comment9.params=i\ arr
+comment9.target=int\ arrWeirdSum(int,\ int[])
+numComments=12

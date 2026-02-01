@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Spring2024_Q2
+comment1.params=value
+comment1.target=Node(int)
+comment2.params=elements
+comment2.target=Node\ createLinkedList(int[])
+comment3.params=head
+comment3.target=void\ printLinkedList(Node)
+comment4.params=head\ givenNum
+comment4.target=boolean\ isSumPossible(Node,\ int)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

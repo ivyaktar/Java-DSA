@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=RecursionExamples01
+comment1.params=i
+comment1.target=void\ show1to4(int)
+comment2.params=i
+comment2.target=void\ show4to1(int)
+comment3.params=i
+comment3.target=void\ show4to1ReverseOrder(int)
+comment4.params=i\ n
+comment4.target=int\ sum1toN(int,\ int)
+comment5.params=n
+comment5.target=int\ factLoop(int)
+comment6.params=n
+comment6.target=int\ factRec(int)
+comment7.params=n
+comment7.target=int\ getNthFibonacci(int)
+comment8.params=n
+comment8.target=int\ getNthFibonacciRecursive(int)
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10

@@ -1,0 +1,57 @@
+The change from `this.status` to `tea.status` in static methods was necessary because of a fundamental rule in Java:
+
+### **Why `this.status` Doesn't Work in Static Methods**
+1. **`this` refers to the current instance** of the class, but **static methods belong to the class itself**, not any specific instance.
+   - Example: If you have `KKTea t1` and `KKTea t2`, calling `KKTea.updateSoldStatusRegular(t1)` means the method doesn't know which instance's `status` to modify unless we explicitly pass it (`tea.status`).
+
+2. **Static methods cannot access instance fields (`status`)** directly because they don’t operate on an object.  
+   - `this.status` → ❌ (Compiler error: "Cannot use this in a static context")
+   - `tea.status` → ✅ (We explicitly tell Java which object's `status` to modify)
+
+---
+
+### **Original Problem in Your Code**
+In your initial implementation:
+```java
+public static void updateSoldStatusRegular(KKTea tea) {
+    this.status = true; // ❌ ERROR: 'this' doesn't exist in static method
+    retotal++;
+    total++;
+}
+```
+- `this` was incorrectly used in a `static` method.
+
+### **Fixed Version**
+```java
+public static void updateSoldStatusRegular(KKTea tea) {
+    tea.status = true; // ✅ Correct: Uses the passed object's status
+    retotal++;
+    total++;
+}
+```
+- Now, it correctly modifies the `status` of the `KKTea` object passed as an argument (`tea`).
+
+---
+
+### **Alternative Solution (Better Approach)**
+Instead of using **static methods**, a cleaner OOP approach is to make them **instance methods** (as in my final fixed code):
+```java
+// Non-static method (called on an object)
+public void updateSoldStatusRegular() {
+    this.status = true; // ✅ 'this' works because it's an instance method
+    retotal++;
+    total++;
+}
+```
+- Now, you call it like:  
+  ```java
+  t1.updateSoldStatusRegular(); // Updates t1's status
+  t2.updateSoldStatusRegular(); // Updates t2's status
+  ```
+
+### **Key Takeaways**
+1. **Static methods** → No `this`, must explicitly pass objects to modify their state.
+2. **Instance methods** → Can use `this` to modify the current object.
+3. **Best Practice** → Prefer instance methods when working with object state (`status` in this case).
+
+Your final fixed code (using instance methods) is the cleaner solution, but the `tea.status` fix would work if you **had** to keep the methods static.

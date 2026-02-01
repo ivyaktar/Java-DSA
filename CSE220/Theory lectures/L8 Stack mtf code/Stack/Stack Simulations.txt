@@ -1,0 +1,20 @@
+1. If a digit means push, * means pop and # means peek, simulate the stack at every step
+1 2 5 * 6 # * 5 * * # * # 1 * *
+
+
+2. Evaluate the following expression using stack and see if the blackets match or not
+( 5 + ( 6 / (2 - 3)) * 5 ) -2 ) 
+
+
+3. Convert the following infix expression to postfix using stack
+
+5 + ( 2 * 4 // 3 ) * ( 14 % ( 6 // 2 ) ) - 3
+
+Answer: 5 2 4 * 3 // 14 6 2 // % * + 3 -
+
+
+4. Evaluate the following postfix expression using stack
+
+5 2 4 * 3 // 14 6 2 // % * + 3 -
+
+Answer: 5 + ( 2 * 4 // 3 ) * ( 14 % ( 6 // 2 ) ) - 3

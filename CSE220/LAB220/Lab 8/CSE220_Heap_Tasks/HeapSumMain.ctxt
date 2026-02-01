@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=HeapSumMain
+comment1.params=A\ val
+comment1.target=int[]\ removeElement(int[],\ int)
+comment1.text=Removes\ the\ first\ occurrence\ of\ a\ value\ from\ the\ array.
+comment2.params=A\ k
+comment2.target=void\ heapSum(int[],\ int)
+comment2.text=Performs\ k\ rounds\ of\ max/min\ extraction\ from\ heaps\ and\ inserts\ the\ difference\ into\ the\ array.
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+comment3.text=Main\ method\ to\ run\ the\ heapSum\ logic\ on\ a\ sample\ array.
+numComments=4

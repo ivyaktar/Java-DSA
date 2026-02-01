@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=StackTask_conditional_reverse
+comment1.params=data
+comment1.target=Node(int)
+comment2.params=stack
+comment2.target=Stack\ conditionalReverse(Stack)
+comment3.params=stack
+comment3.target=void\ printStack(Stack)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5
